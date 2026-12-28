@@ -25,7 +25,7 @@ msgstr "Mga Setting"
 
 #: account.html account/sidebar.html.jinja
 msgid "Settings & Privacy"
-msgstr "Mga Setting at Privacy"
+msgstr "Mga Setting at Pagkapribado"
 
 #: account.html.jinja databarDiff.html
 msgid "View"
@@ -41,7 +41,7 @@ msgstr "I-edit"
 
 #: account.html.jinja
 msgid "Your Profile Page"
-msgstr "Iyong Pahina ng Profile"
+msgstr "Ang Pahina ng Iyong Profile"
 
 #: account.html.jinja
 msgid "View or Edit your Reading Log"
@@ -89,7 +89,7 @@ msgstr "Mangyaring makipag-ugnayan sa amin kung kailangan mo ng tulong sa iba pa
 
 #: batch_import.html batch_import_list.html
 msgid "Batch Imports"
-msgstr "Batch Imports"
+msgstr "Mga Pag-import ng Batch"
 
 #: BatchImportNavigation.html batch_import.html
 msgid "New Batch Import"
@@ -113,11 +113,11 @@ msgstr "O kopyahin/i-paste ang JSONL na teksto:"
 
 #: batch_import.html import_preview.html
 msgid "Import"
-msgstr "Import"
+msgstr "I-import"
 
 #: batch_import.html
 msgid "Import failed."
-msgstr "Nabigo ang import."
+msgstr "Nabigo ang pag-import."
 
 #: batch_import.html
 msgid "No import will be queued until *every* record validates successfully."
@@ -234,7 +234,7 @@ msgstr "Oras ng Pag-import"
 
 #: account/import.html admin/imports.html admin/imports_by_date.html batch_import_view.html goodreads_import.js librarian-dashboard/index.js
 msgid "Error"
-msgstr "Error"
+msgstr "Mali"
 
 #: batch_import_view.html
 msgid "IA ID"
@@ -263,7 +263,7 @@ msgstr "Tukuyin"
 #: diff.html
 #, python-format
 msgid "Diff on %s"
-msgstr "Diff sa %s"
+msgstr "Kaibahan sa %s"
 
 #: diff.html
 #, python-format
@@ -348,7 +348,7 @@ msgstr "Komento"
 
 #: history.html
 msgid "Diff"
-msgstr "Diff"
+msgstr "Kaibahan"
 
 #. Column header labeling the "A" side (the earlier/left revision) of a revision comparison on a page's edit-history table. Keep extremely short; a single letter is ideal. Pairs with "B".
 #: history.html
@@ -384,7 +384,7 @@ msgstr "Piliin ang rebisyon %s bilang A o B para sa paghahambing"
 
 #: import_preview.html
 msgid "Import Preview"
-msgstr "Import Preview"
+msgstr "I-import ang Preview"
 
 #: import_preview.html
 msgid "Preview Import"
@@ -464,11 +464,11 @@ msgstr "ID ng Tagapagbigay"
 
 #: import_preview.html openlibrary/edition_scorecard.py
 msgid "Access"
-msgstr "Access"
+msgstr "Pag-access"
 
 #: import_preview.html openlibrary/plugins/openlibrary/contribute.py type/edition/view.html type/work/view.html
 msgid "Format"
-msgstr "Format"
+msgstr "I-format"
 
 #: books/edit/web.html import_preview.html
 msgid "URL"
@@ -687,7 +687,7 @@ msgstr "Di-wastong MARC na rekord."
 
 #: showmarc.html.jinja
 msgid "LEADER:"
-msgstr "LEADER:"
+msgstr "PINUNO:"
 
 #: showmarc.html.jinja type/tag/index.html.jinja
 msgid "Next"
@@ -6297,7 +6297,7 @@ msgstr "Bumuo"
 
 #: shell/footer.html.jinja shell/header.html.jinja
 msgid "Developer Center"
-msgstr "Developer Center"
+msgstr "Sentro ng Developer"
 
 #: shell/footer.html.jinja
 msgid "API Documentation"
@@ -6370,7 +6370,7 @@ msgstr "Ang Open Library ay isang bukas, na-edit na katalogo ng aklatan, bumubuo
 
 #: shell/header.html.jinja
 msgid "The Internet Archive's Open Library: One page for every book"
-msgstr "Open Library ng Internet Archive: Isang pahina para sa bawat aklat"
+msgstr "Open Library ng Arkibos sa Internet: Isang pahina para sa bawat aklat"
 
 #: shell/header.html.jinja type/list/embed.html
 msgid "Open Library logo"
@@ -20264,9 +20264,6 @@ msgstr[1] "<b>%(count)s</b> tao ang tumulong"
 #~ msgid "Upload image"
 #~ msgstr "I-upload ang larawan"
 
-#~ msgid "Upload Image"
-#~ msgstr "I-upload ang Larawan"
-
 #~ msgid "Uploading..."
 #~ msgstr "Ipinapadala..."
 
@@ -20349,7 +20346,7 @@ msgstr[1] "<b>%(count)s</b> tao ang tumulong"
 #~ msgstr "Bumalik sa Tuktok"
 
 #~ msgid "Explore Open Library Developer Center"
-#~ msgstr "Galugarin ang Open Library Developer Center"
+#~ msgstr "Galugarin ang Open Library Sentro ng Developer"
 
 #~ msgid "Explore Open Library APIs"
 #~ msgstr "Galugarin ang Open Library APIs"
