@@ -2622,7 +2622,7 @@ msgstr "[Sentro ng Admin] Mga Spam na Salita"
 
 #: admin/spamwords.html
 msgid "Please enter the SPAM regular expressions in the textarea below, one per line."
-msgstr "Pakisok ang mga SPAM na regular expression sa textarea sa ibaba, isa bawat linya."
+msgstr "Ipasok ang mga SPAM na regular expression sa textarea sa ibaba, isa bawat linya."
 
 #: admin/spamwords.html
 msgid "Be sure to escape any meta characters that are meant to be character literals."
@@ -2642,7 +2642,7 @@ msgstr "Mga Spam na Domain"
 
 #: admin/spamwords.html
 msgid "Please enter domains to blacklist in the textarea below, one per line."
-msgstr "Pakisok ang mga domain na ilalagay sa blacklist sa textarea sa ibaba, isa bawat linya."
+msgstr "Ipasok ang mga domain na ilalagay sa blacklist sa textarea sa ibaba, isa bawat linya."
 
 #: admin/inspect/store.html
 msgid "Admin Center / Inspect"
@@ -2662,7 +2662,7 @@ msgstr "Susi"
 
 #: admin/inspect/store.html
 msgid "Query"
-msgstr "Query"
+msgstr "Tanong"
 
 #: admin/inspect/store.html search/lists.html.jinja stats/lists.html.jinja
 msgid "Type"
@@ -18975,7 +18975,7 @@ msgstr[1] "<b>%(count)s</b> tao ang tumulong"
 #~ msgstr "Ipadala Ito"
 
 #~ msgid "Please enter a new password for your Open Library account."
-#~ msgstr "Pakisok ang bagong password para sa iyong Open Library account."
+#~ msgstr "Ipasok ang bagong password para sa iyong Open Library account."
 
 #~ msgid "Reset"
 #~ msgstr "I-reset"
