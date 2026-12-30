@@ -1959,7 +1959,7 @@ msgstr "Buod"
 
 #: admin/imports.html
 msgid "Pending Items:"
-msgstr "Mga Nakatakdang Item:"
+msgstr "Mga Nakatakdang Items:"
 
 #: admin/imports.html
 #, python-format
@@ -2000,7 +2000,7 @@ msgstr "Mga Kamakailang Inangkat"
 
 #: admin/imports.html admin/imports_by_date.html contribute/admin/project.html.jinja
 msgid "Identifier"
-msgstr "Identifier"
+msgstr "Tagatukoy"
 
 #: admin/imports.html admin/imports_by_date.html
 msgid "Imported Time"
@@ -2208,15 +2208,15 @@ msgstr "Graph ng Natatanging IP ng mga bisita bawat araw"
 
 #: admin/index.html
 msgid "Borrows"
-msgstr "Pumutang"
+msgstr "Mga Panghihiram"
 
 #: admin/index.html
 msgid "Borrows, last 3 months graph"
-msgstr "Pumutang, graph ng huling 3 buwan"
+msgstr "Mga Panghihiram, graph ng huling 3 buwan"
 
 #: admin/index.html
 msgid "Borrows, last 2 years graph"
-msgstr "Pumutang, graph ng huling 2 taon"
+msgstr "Mga Panghihiram, graph ng huling 2 taon"
 
 #: admin/index.html
 msgid "Unique Logins"
@@ -2251,7 +2251,7 @@ msgstr[1] "%d Kasalukuyang Pautang"
 
 #: admin/loans_table.html
 msgid "Loan Expires"
-msgstr "Nagtatapos ang Pautang"
+msgstr "Pagtatapos ng Pautang"
 
 #: RecentChanges.html admin/ip/view.html admin/loans_table.html admin/people/edits.html recentchanges/render.html recentchanges/render.html.jinja recentchanges/updated_records.html
 msgid "What"
@@ -20263,6 +20263,9 @@ msgstr[1] "<b>%(count)s</b> tao ang tumulong"
 
 #~ msgid "Upload image"
 #~ msgstr "I-upload ang larawan"
+
+#~ msgid "Upload Image"
+#~ msgstr "I-upload ang Larawan"
 
 #~ msgid "Uploading..."
 #~ msgstr "Ipinapadala..."
