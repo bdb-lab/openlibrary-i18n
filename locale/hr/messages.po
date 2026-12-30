@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: Open Library VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
 "POT-Creation-Date: 2026-04-28 18:58-0400\n"
-"PO-Revision-Date: 2026-12-23 17:25+0000\n"
+"PO-Revision-Date: 2026-12-25 22:34+0000\n"
 "Last-Translator: Milo Ivir <user-83@users.noreply.translate.archive.org>\n"
 "Language: hr\n"
 "Language-Team: Croatian <https://translate.archive.org/projects/openlibrary/website/hr/>\n"
@@ -185,7 +185,7 @@ msgstr "Sve"
 msgid "Name"
 msgstr "Ime"
 
-#: batch_import_list.html batch_import_view.html merge_request_table/merge_request_stats.html.jinja merge_request_table/table_header.html
+#: batch_import_list.html batch_import_view.html merge_request_table/merge_request_stats.html.jinja merge_request_table/table_header.html.jinja
 msgid "Submitter"
 msgstr "Podnositelj"
 
@@ -322,7 +322,7 @@ msgstr "YAML prikaz:"
 
 #: history.html
 msgid "History of edits to"
-msgstr "Povijest promjena u"
+msgstr "Povijest uređivanja u"
 
 #: history.html
 msgid "Revision comparison"
@@ -412,7 +412,7 @@ msgstr "Djelo izmijenjeno: %(link)s"
 
 #: import_preview.html
 msgid "New edition will be created"
-msgstr "Novo izdanje bit će stvoreno"
+msgstr "Stvorit će se novo izdanje"
 
 #: import_preview.html
 #, python-format
@@ -422,7 +422,7 @@ msgstr "Izdanje pronađeno: %(link)s"
 #: import_preview.html
 #, python-format
 msgid "Edition modified: %(link)s"
-msgstr "Izdanje izmijenjeno: %(link)s"
+msgstr "Izdanje promijenjeno: %(link)s"
 
 #: import_preview.html
 #, python-format
@@ -664,7 +664,7 @@ msgstr "Samo prijavljeni korisnici smiju dodavati zapise u Open Library. <a href
 #: permission_denied.html
 #, python-format
 msgid "Only logged users are allowed to modify records on Open Library. Please <a href=\"%s\">log in</a> to edit this page."
-msgstr "Samo prijavljeni korisnici smiju mijenjati zapise u Open Library. <a href=\"%s\">Prijavi se</a> ako želiš dodati knjigu."
+msgstr "Samo prijavljeni korisnici smiju mijenjati zapise u Open Library. <a href=\"%s\">Prijavi se</a> za uređivanje ove stranice."
 
 #: permission_denied.html
 #, python-format
@@ -1707,7 +1707,7 @@ msgstr "Cilj čitanja za %(year)d."
 
 #: account/sidebar.html.jinja
 msgid "Update your reading goal"
-msgstr "Ažuriraj svoj cilj čitanja"
+msgstr "Aktualiziraj svoj cilj čitanja"
 
 #: account/sidebar.html.jinja
 #, python-format
@@ -2468,7 +2468,7 @@ msgstr "Odaberi %(username)s"
 
 #: admin/new_accounts.html.jinja
 msgid "Blocked, edits reverted"
-msgstr "Blokiran, uređivanja poništena"
+msgstr "Blokirano, uređivanja su poništena"
 
 #: admin/new_accounts.html.jinja type/user/view.html
 msgid "Blocked"
@@ -2830,8 +2830,8 @@ msgstr "prijavi se kao ovaj korisnik"
 
 #: admin/people/view.html
 #, python-format
-msgid "Activated on <span class=\"time\">%(date)s</span> from <a href=\"/admin/ip/%(ip)s\">%(ip)s</a>."
-msgstr "Aktiviran <span class=\"time\">%(date)s</span> od <a href=\"/admin/ip/%(ip)s\">%(ip)s</a>."
+msgid "Activated on <span class=\"time\">%(date)s</span>."
+msgstr "Aktivirano <span class=\"time\">%(date)s</span>."
 
 #: admin/people/view.html
 msgid "unblock this account"
@@ -3498,7 +3498,7 @@ msgstr "Možeš tražiti po imenu autora (poput <em>j k rowling</em>) ili po Ope
 
 #: books/edit.html
 msgid "Author editing requires javascript"
-msgstr "Za mijenjanje autora potreban je JavaScript"
+msgstr "Za uređivanje autora je potreban JavaScript"
 
 #: books/edit.html
 msgid "Add Excerpts"
@@ -3683,7 +3683,7 @@ msgstr "Odnosi se na sva izdanja"
 
 #: books/edit/edition.html
 msgid "Edit in Work Details"
-msgstr "Uredi u Detaljima djela"
+msgstr "Uredi u detaljima djela"
 
 #: books/edit/edition.html
 msgid "Publishing Info"
@@ -3759,7 +3759,7 @@ msgstr "Prema izjavi:"
 
 #: books/edit/edition.html
 msgid "For example: <em>edited by David Anderson</em>"
-msgstr "Na primjer: <em>uredio David Anderson</em>"
+msgstr "Na primjer: <em>autor uređivanja: David Anderson</em>"
 
 #: books/edit/edition.html openlibrary/contribute/field_guides.py
 msgid "What language is this edition written in?"
@@ -3843,7 +3843,7 @@ msgstr "Možeš tražiti po naslovu ili po Open Library ID-u (poput <a href=\"/w
 
 #: books/edit/edition.html
 msgid "WARNING: Any edits made to the work from this page will be ignored."
-msgstr "UPOZORENJE: Zanemarit će se sve promjene djela s ove stranice."
+msgstr "UPOZORENJE: Zanemarit će se sva uređivanja djela s ove stranice."
 
 #: books/edit/edition.html
 msgid "Copy authors to new work"
@@ -4182,7 +4182,7 @@ msgstr "%(field)s za %(title)s"
 
 #: contribute/done.html.jinja
 msgid "The record is updated."
-msgstr "Zapis je ažuriran."
+msgstr "Zapis je aktualiziran."
 
 #: contribute/done.html.jinja
 msgid "See it in the record's history"
@@ -4335,11 +4335,11 @@ msgstr[2] "%(value)s, na %(count)d izdanja"
 
 #: contribute/fill.html.jinja contribute/parts.html.jinja
 msgid "Add a comment about your edit"
-msgstr "Dodaj komentar o svojoj promjeni"
+msgstr "Dodaj komentar o svojem uređivanju"
 
 #: contribute/fill.html.jinja contribute/parts.html.jinja
 msgid "Edit comment"
-msgstr "Komentar o uređivanju"
+msgstr "Uredi komentar"
 
 #: contribute/fill.html.jinja contribute/parts.html.jinja
 msgid "Where you found it"
@@ -4422,7 +4422,7 @@ msgstr "Mnogim knjigama na Open Library još uvijek nedostaje neki podatak: nasl
 
 #: contribute/landing.html.jinja
 msgid "Quiet for the moment. Edits show up here as they happen."
-msgstr "Trenutačno nema aktivnosti. Promjene će se ovdje pojaviti čim se dogode."
+msgstr "Trenutačno nema aktivnosti. Uređivanja će se ovdje pojaviti čim se dogode."
 
 #: contribute/landing.html.jinja
 msgid "What a task looks like"
@@ -4810,7 +4810,7 @@ msgstr "Datumi su prikazani u UTC-u. Broj ljudi, spremanja i trend broje se svak
 
 #: contribute/admin/project.html.jinja
 msgid "Edit details"
-msgstr "Uredi podatke"
+msgstr "Uredi detalje"
 
 #: contribute/admin/project.html.jinja
 msgid "Start date"
@@ -4955,7 +4955,7 @@ msgstr "Skoči na"
 msgid "%(genre)s subgenres"
 msgstr "Podžanrovi %(genre)s"
 
-#: LibraryExplorer/components/LibraryToolbar.vue home/genre_shelf.html.jinja merge_request_table/table_header.html
+#: LibraryExplorer/components/LibraryToolbar.vue home/genre_shelf.html.jinja merge_request_table/table_header.html.jinja
 msgid "Newest"
 msgstr "Najnovije"
 
@@ -4977,7 +4977,7 @@ msgstr "Katalog svake ikad objavljene knjige, koji održavaju čitatelji poput t
 
 #: home/library_row.html.jinja
 msgid "Start contributing"
-msgstr "Počnite doprinositi"
+msgstr "Počni doprinositi"
 
 #: home/library_row.html.jinja
 msgid "Editable"
@@ -4997,11 +4997,11 @@ msgstr "Svaki zapis, besplatan za preuzimanje"
 
 #: home/library_row.html.jinja
 msgid "Nonprofit"
-msgstr "Neprofitno"
+msgstr "Neprofitna organizacija"
 
 #: home/library_row.html.jinja
 msgid "Run by the Internet Archive"
-msgstr "Vodi ga Internet Archive"
+msgstr "Pokreće ju Internet Archive"
 
 #: home/library_row.html.jinja
 msgid "In the last month"
@@ -5156,11 +5156,11 @@ msgstr[2] "%(count)s izdanja e-knjiga"
 
 #: lib/edit_head.html lib/view_head.html
 msgid "This doc was last edited by"
-msgstr "Ovaj je dokument zadnji put promijenio/la"
+msgstr "Autor zadnjeg uređivanja ovog dokumenta je"
 
 #: lib/edit_head.html lib/view_head.html
 msgid "This doc was last edited anonymously"
-msgstr "Ovaj je dokument zadnji put promijenjen anonimno"
+msgstr "Ovaj je dokument zadnji put uređen anonimno"
 
 #: lib/exports.html
 msgid "Download catalog record:"
@@ -5223,7 +5223,7 @@ msgstr "Autor promjene: %(user)s"
 
 #: lib/not_logged.html
 msgid "<strong>You are not <a href=\"/account/login\" title=\"Log in now\">logged in</a>.</strong> Open Library will record your IP address and include it in this page's publicly accessible edit history. If you <a href=\"/account/create\" title=\"Create an Open Library account\">create an account</a>, your IP address is concealed and you can more easily keep track of all your edits and additions."
-msgstr "<strong>Nisi<a href=\"/account/login\" title=\"Prijavi se sada\">prijavljen/a</a>.</strong>Open Library će zabilježiti tvoju IP adresu i uključiti je u ovu javno dostupnu povijest promjena. Ako <a href=\"/account/create\" title=\"Stvori Open Library račun\">otvoriš račun</a>, tvoja se IP adresa skriva i možeš lakše pratiti sve tvoje promjene i dodavanja."
+msgstr "<strong>Nisi<a href=\"/account/login\" title=\"Prijavi se sada\">prijavljen/a</a>.</strong>Open Library će zabilježiti tvoju IP adresu i uključiti je u ovu javno dostupnu povijest uređivanja. Ako <a href=\"/account/create\" title=\"Stvori Open Library račun\">otvoriš račun</a>, tvoja se IP adresa skriva i možeš lakše pratiti sva tvoja uređivanja i dodavanja."
 
 #: librarian_dashboard/data_quality_table.html.jinja
 msgid "Data quality table"
@@ -5601,11 +5601,11 @@ msgstr "Prošli mjesec"
 msgid "Requests"
 msgstr "Zahtjevi"
 
-#: merge_request_table/merge_request_stats.html.jinja merge_request_table/table_header.html openlibrary/core/edits.py
+#: merge_request_table/merge_request_stats.html.jinja merge_request_table/table_header.html.jinja openlibrary/core/edits.py
 msgid "Merged"
 msgstr "Spojeno"
 
-#: merge_request_table/merge_request_stats.html.jinja merge_request_table/table_header.html openlibrary/core/edits.py
+#: merge_request_table/merge_request_stats.html.jinja merge_request_table/table_header.html.jinja openlibrary/core/edits.py
 msgid "Declined"
 msgstr "Odbijeno"
 
@@ -5615,7 +5615,7 @@ msgstr "Stopa spajanja"
 
 #: merge_request_table/merge_request_stats.html.jinja openlibrary/fastapi/merge_stats.py
 msgid "Community Edit Request Statistics"
-msgstr "Statistika zahtjeva za uređivanje zajednice"
+msgstr "Statistika zahtjeva uređivanja zajednice"
 
 #: merge_request_table/merge_request_stats.html.jinja
 msgid "Closed requests only. Requests still waiting for review are not counted."
@@ -5629,7 +5629,7 @@ msgstr "Recenzenti"
 msgid "Submitters"
 msgstr "Podnositelji"
 
-#: merge_request_table/merge_request_stats.html.jinja merge_request_table/table_header.html
+#: merge_request_table/merge_request_stats.html.jinja merge_request_table/table_header.html.jinja
 msgid "Reviewer"
 msgstr "Recenzent"
 
@@ -5641,130 +5641,117 @@ msgstr "Zahtjevi za autore"
 msgid "Work requests"
 msgstr "Zahtjevi za djela"
 
-#: merge_request_table/merge_request_stats.html.jinja merge_request_table/merge_request_table.html
+#: merge_request_table/merge_request_stats.html.jinja merge_request_table/merge_request_table.html.jinja
 msgid "No entries here!"
 msgstr "Ovdje nema unosa!"
 
-#: merge_request_table/merge_request_table.html
-#, python-format
-msgid "Showing %(username)s's requests only."
-msgstr "Prikazuju se samo zahtjevi od %(username)s."
-
-#: merge_request_table/merge_request_table.html
-msgid "Show all requests"
-msgstr "Prikaži sve zahtjeve"
-
-#: merge_request_table/merge_request_table.html
-msgid "Showing all requests."
-msgstr "Prikazuju se svi zahtjevi."
-
-#: merge_request_table/merge_request_table.html
-msgid "Show my requests"
-msgstr "Prikaži moje zahtjeve"
-
-#: merge_request_table/merge_request_table.html
+#: merge_request_table/merge_request_table.html.jinja
 msgid "Community Edit Requests"
-msgstr "Zahtjevi promjena zajednice"
+msgstr "Zahtjevi uređivanja zajednice"
 
-#: merge_request_table/merge_request_table.html
+#: merge_request_table/merge_request_table.html.jinja
 msgid "View reviewer and submitter statistics"
 msgstr "Pogledaj statistiku recenzenata i podnositelja"
 
-#: merge_request_table/table_header.html
+#: merge_request_table/table_header.html.jinja
 msgid "Open"
 msgstr "Otvoreno"
 
-#: merge_request_table/table_header.html
+#: merge_request_table/table_header.html.jinja
 msgid "Closed"
 msgstr "Zatvoreno"
 
-#: merge_request_table/table_header.html
+#: merge_request_table/table_header.html.jinja
 msgid "Status ▾"
 msgstr "Stanje ▾"
 
-#: merge_request_table/table_header.html
+#: merge_request_table/table_header.html.jinja
 msgid "Request Status"
 msgstr "Stanje zahtjeva"
 
-#: merge_request_table/table_header.html
+#: merge_request_table/table_header.html.jinja
 msgid "Submitter ▾"
 msgstr "Podnositelj ▾"
 
-#: merge_request_table/table_header.html
+#: merge_request_table/table_header.html.jinja
 msgid "Filter submitters"
 msgstr "Filtriraj podnositelje"
 
-#: merge_request_table/table_header.html
+#: merge_request_table/table_header.html.jinja
 msgid "Submitted by me"
 msgstr "Ja sam podnositelj"
 
-#: merge_request_table/table_header.html
+#: merge_request_table/table_header.html.jinja
 msgid "Reviewer ▾"
 msgstr "Recenzent ▾"
 
-#: merge_request_table/table_header.html
+#: merge_request_table/table_header.html.jinja
 msgid "Filter reviewers"
 msgstr "Filtriraj recenzente"
 
-#: merge_request_table/table_header.html
+#: merge_request_table/table_header.html.jinja
 msgid "Assigned to nobody"
 msgstr "Nikome nije dodijeljeno"
 
-#: merge_request_table/table_header.html
+#: merge_request_table/table_header.html.jinja
 msgid "Sort ▾"
 msgstr "Razvrstaj ▾"
 
 #. A tab that opens the options for ordering the books shown.
-#: LibraryExplorer/components/LibraryToolbar.vue merge_request_table/table_header.html
+#: LibraryExplorer/components/LibraryToolbar.vue merge_request_table/table_header.html.jinja
 msgid "Sort"
 msgstr "Razvrstaj"
 
-#: LibraryExplorer/components/LibraryToolbar.vue merge_request_table/table_header.html
+#: LibraryExplorer/components/LibraryToolbar.vue merge_request_table/table_header.html.jinja
 msgid "Oldest"
 msgstr "Najstarije"
 
-#: merge_request_table/table_row.html
+#: merge_request_table/table_row.html.jinja
 msgid "An untitled work"
 msgstr "Djelo bez naslova"
 
-#: merge_request_table/table_row.html
+#: merge_request_table/table_row.html.jinja
 msgid "An unnamed author"
 msgstr "Neimenovani autor"
 
-#: merge_request_table/table_row.html
+#: merge_request_table/table_row.html.jinja
 msgid "Open request"
 msgstr "Otvoreni zahtjev"
 
-#: merge_request_table/table_row.html
+#: merge_request_table/table_row.html.jinja
 msgid "Closed request"
 msgstr "Zatvoreni zahtjev"
 
-#: merge_request_table/table_row.html
+#: merge_request_table/table_row.html.jinja
 msgid "No comments yet."
 msgstr "Još nema komentara."
 
-#: merge_request_table/table_row.html
+#: merge_request_table/table_row.html.jinja
 msgid "Add a comment..."
 msgstr "Dodaj komentar …"
 
-#: merge_request_table/table_row.html
+#: merge_request_table/table_row.html.jinja
 msgid "Reply"
 msgstr "Odgovori"
 
-#: merge_request_table/table_row.html
+#: merge_request_table/table_row.html.jinja
 #, python-format
 msgid "MR #%(id)s opened %(date)s by <a href=\"/people/%(submitter)s\" class=\"commenter\">@%(submitter)s</a>"
 msgstr "Zahtjev za spajanje #%(id)s je otvoren %(date)s od <a href=\"/people/%(submitter)s\" class=\"commenter\">@%(submitter)s</a>"
 
-#: merge_request_table/table_row.html
+#: merge_request_table/table_row.html.jinja
 msgid "Click to close this Merge Request"
 msgstr "Klikni za zatvaranje ovog zahtjeva za spajanje"
 
-#: merge_request_table/table_row.html
+#: merge_request_table/table_row.html.jinja
+msgid "Unassign reviewer"
+msgstr "Ukloni dodjelu recenzenta"
+
+#: merge_request_table/table_row.html.jinja
 msgid "Review <!-- (merge request) -->"
 msgstr "Pregled <!-- (zahtjev za spajanje) -->"
 
-#: merge_request_table/table_row.html
+#: merge_request_table/table_row.html.jinja
 msgid "comments"
 msgstr "komentari"
 
@@ -5910,7 +5897,7 @@ msgstr "Nedavne promjene"
 
 #: recentchanges/index.html recentchanges/index.html.jinja
 msgid "Books Edited"
-msgstr "Promijenjene knjige"
+msgstr "Uređene knjige"
 
 #: recentchanges/index.html recentchanges/index.html.jinja
 msgid "Author Merges"
@@ -6456,7 +6443,7 @@ msgstr "Poboljšaj katalog"
 
 #: shell/header.html.jinja
 msgid "Recent Community Edits"
-msgstr "Nedavne promjene zajednice"
+msgstr "Nedavna uređivanja zajednice"
 
 #: shell/header.html.jinja
 msgid "Resources"
@@ -6737,7 +6724,7 @@ msgstr "Opseg"
 
 #: stats/tasks.html.jinja
 msgid "All editing"
-msgstr "Sve uređivanje"
+msgstr "Sva uređivanja"
 
 #: openlibrary/views/loanstats.py stats/tasks.html.jinja
 msgid "Through Tasks"
@@ -6757,7 +6744,7 @@ msgstr "Udio putem Zadataka"
 
 #: stats/tasks.html.jinja
 msgid "Tasks saves as a share of all edits, and Tasks editors as a share of all editors, by day."
-msgstr "Spremanja putem Zadataka kao udio svih uređivanja, i urednici Zadataka kao udio svih urednika, po danu."
+msgstr "Spremanja putem zadataka kao udio svih uređivanja, i urednici zadataka kao udio svih urednika, po danu."
 
 #: stats/tasks.html.jinja tasks_stats.js
 msgid "Of edits"
@@ -7673,7 +7660,7 @@ msgstr "Pogledaj sve"
 
 #: type/user/view.html
 msgid "No edits. Yet."
-msgstr "Nema promjena. Još."
+msgstr "Nema uređivanja. Još."
 
 #: type/usergroup/edit.html
 msgid "Members:"
@@ -7797,7 +7784,7 @@ msgstr "Preporučena cijena %(price)s"
 #: AffiliateLinks.html.jinja
 #, python-format
 msgid "Save %(percent)d%%"
-msgstr "Uštedite %(percent)d%%"
+msgstr "Uštedi %(percent)d%%"
 
 #: AffiliateLinks.html.jinja
 msgid "Out of stock"
@@ -8250,16 +8237,16 @@ msgstr "Pogledaj ovu stranicu (izađi iz prikaza usporedbe)"
 
 #: databarEdit.html.jinja
 msgid "View this page (exit Edit mode)"
-msgstr "Pogledaj ovu stranicu (izađite iz modusa uređivanja)"
+msgstr "Pogledaj ovu stranicu (izađi iz modusa uređivanja)"
 
 #: databarHistory.html databarView.html
 #, python-format
 msgid "Last edited by %(author_link)s"
-msgstr "Autor zadnje promjene: %(author_link)s"
+msgstr "Autor zadnjeg uređivanja: %(author_link)s"
 
 #: databarHistory.html databarView.html
 msgid "Last edited anonymously"
-msgstr "Zadnja promjena urađena anonimno"
+msgstr "Zadnje uređivanje izrađena anonimno"
 
 #: databarTemplate.html databarView.html
 msgid "View this template's edit history"
@@ -8298,7 +8285,7 @@ msgstr "Idi na stranicu knjige"
 
 #: contribute/parts.html.jinja
 msgid "How this edit goes wrong"
-msgstr "Kako ova izmjena može biti pogrešna"
+msgstr "Kako ovo uređivanje može biti pogrešno"
 
 #: contribute/parts.html.jinja
 msgid "What the record says"
@@ -13894,7 +13881,7 @@ msgstr "promjene pri postavljanju"
 
 #: TestingEnvironment/utils.js
 msgid "Update pin"
-msgstr "Ažuriraj pričvršćenje"
+msgstr "Aktualiziraj pričvršćenje"
 
 #: TestingEnvironment/utils.js
 msgid "Enable"
@@ -13936,7 +13923,7 @@ msgstr "Odstupanje nepoznato, pričvršćeno na %(sha)s"
 #: TestingEnvironment/utils.js
 #, python-format
 msgid "Up-to-date, pinned at %(sha)s"
-msgstr "Ažurirano, pričvršćeno na %(sha)s"
+msgstr "Aktualno, pričvršćeno na %(sha)s"
 
 #: TestingEnvironment/utils.js
 msgid "Never deployed"
@@ -14287,7 +14274,7 @@ msgstr "Jedna od slika koje si dodao/la nije JPG, GIF, PNG ili WebP datoteka."
 
 #: lit/OlCoverManager.js
 msgid "Your changes couldn’t be saved. Try again."
-msgstr "Tvoje izmjene nije bilo moguće spremiti. Pokušaj ponovo."
+msgstr "Tvoje se promjene nisu mogle spremiti. Pokušaj ponovo."
 
 #: lit/OlCoverManager.js
 msgid "The connection dropped before your changes were saved. Check your connection and try again."
@@ -14388,7 +14375,7 @@ msgstr "Smjernice za naslovnice"
 
 #: lit/OlCoverManager.js
 msgid "Cover updated"
-msgstr "Naslovnica ažurirana"
+msgstr "Naslovnica aktualizirana"
 
 #: lit/OlCoverManager.js
 msgid "Current photo"
@@ -14429,7 +14416,7 @@ msgstr "Smjernice za slike"
 
 #: lit/OlCoverManager.js
 msgid "Photo updated"
-msgstr "Fotografija ažurirana"
+msgstr "Fotografija aktualizirana"
 
 #: lit/OlDialog.js
 msgid "Close dialog"
@@ -14487,12 +14474,12 @@ msgstr "Sažmi"
 
 #: lit/OlScorecard.js
 msgid "This record was recently edited and this scorecard is outdated. It should update in a minute or so."
-msgstr "Ovaj zapis je nedavno uređen pa je ovaj rezultat zastario. Trebao bi se ažurirati za otprilike minutu."
+msgstr "Ovaj zapis je nedavno uređen pa je ovaj rezultat zastario. Trebao bi se aktualizirati za otprilike minutu."
 
 #: lit/OlSearchStatus.js
 #, python-format
 msgid "At this pace, search will catch up %(time)s."
-msgstr "Ovim tempom, pretraga će se ažurirati %(time)s."
+msgstr "Ovim tempom će pretraga sustići %(time)s."
 
 #: lit/OlSearchStatus.js
 #, python-format
@@ -14510,7 +14497,7 @@ msgstr "Ažurno"
 
 #: lit/OlSearchStatus.js
 msgid "New edits show up in search within minutes."
-msgstr "Nove izmjene pojavljuju se u pretrazi unutar nekoliko minuta."
+msgstr "Nova uređivanja se pojavljuju u pretrazi unutar nekoliko minuta."
 
 #: lit/OlSearchStatus.js
 msgid "Behind"
@@ -14518,7 +14505,7 @@ msgstr "Kasni"
 
 #: lit/OlSearchStatus.js
 msgid "Edits made since then don't show up in search yet. They will once search catches up."
-msgstr "Izmjene napravljene od tada još se ne prikazuju u pretrazi. Prikazat će se kada pretraga nadoknadi zaostatak."
+msgstr "Od tada napravljena uređivanja se još ne prikazuju u pretrazi. Prikazat će se kada pretraga nadoknadi zaostatak."
 
 #: lit/OlSearchStatus.js
 msgid "Stopped"
@@ -14526,7 +14513,7 @@ msgstr "Zaustavljeno"
 
 #: lit/OlSearchStatus.js
 msgid "Search hasn't taken in any edits for a while. Edits made since then don't show up in search yet."
-msgstr "Pretraga već neko vrijeme nije primila nijednu izmjenu. Izmjene napravljene od tada još se ne prikazuju u pretrazi."
+msgstr "Pretraga već neko vrijeme nije primila nijedno uređivanje. Od tada napravljena uređivanja se još ne prikazuju u pretrazi."
 
 #: lit/OlSearchStatus.js openlibrary/core/edits.py
 msgid "Unknown"
@@ -14539,19 +14526,19 @@ msgstr "Ovaj poslužitelj ne može utvrditi koliko je pretraga ažurna."
 #: lit/OlSearchStatus.js
 #, python-format
 msgid "Search has every edit made before %(time)s."
-msgstr "Pretraga sadrži sve izmjene napravljene prije %(time)s."
+msgstr "Pretraga sadrži sva uređivanja napravljene prije %(time)s."
 
 #: lit/OlSearchStatus.js
 msgid "Newest edit in search"
-msgstr "Najnovija izmjena u pretrazi"
+msgstr "Najnovije uređivanje u pretrazi"
 
 #: lit/OlSearchStatus.js
 msgid "Edits waiting"
-msgstr "Izmjene na čekanju"
+msgstr "Uređivanja na čekanju"
 
 #: lit/OlSearchStatus.js
 msgid "Last update"
-msgstr "Zadnje ažuriranje"
+msgstr "Zadnje aktualiziranje"
 
 #: lit/OlSelectPopover.js
 msgid "SELECTED"
@@ -14769,7 +14756,7 @@ msgstr "Ukupno: %(count)s"
 
 #: activity_stats.js tasks_stats.js
 msgid "Today so far, updated hourly"
-msgstr "Danas do sada, ažurira se svaki sat"
+msgstr "Danas do sada, aktualizira se svaki sat"
 
 #: activity_stats.js tasks_stats.js
 msgid "Still in progress"
@@ -14827,7 +14814,7 @@ msgstr "Blokirati odabrane račune?"
 
 #: admin.js
 msgid "Block the selected accounts and revert all their edits?"
-msgstr "Blokirati odabrane račune i poništiti sve njihove izmjene?"
+msgstr "Blokirati odabrane račune i poništiti sva njihova uređivanja?"
 
 #: admin.js
 msgid "Mark the selected accounts trusted? They leave this queue and skip the captcha when adding books."
@@ -15252,12 +15239,12 @@ msgstr "od uređivanja · %(share)s od urednika"
 #: openlibrary/views/loanstats.py tasks_stats.js
 #, python-format
 msgid "%(share)s of all edits"
-msgstr "%(share)s svih uređivanja"
+msgstr "%(share)s od svih uređivanja"
 
 #: openlibrary/views/loanstats.py tasks_stats.js
 #, python-format
 msgid "%(share)s of all editors"
-msgstr "%(share)s svih urednika"
+msgstr "%(share)s od svih urednika"
 
 #: openlibrary/views/loanstats.py tasks_stats.js
 #, python-format
@@ -15296,11 +15283,11 @@ msgstr "Slanje..."
 
 #: bulk-tagger/BulkTagger.js
 msgid "Batch subject update failed. Please try again in a few minutes."
-msgstr "Skupno ažuriranje tema nije uspjelo. Pokušaj ponovno za nekoliko minuta."
+msgstr "Skupno aktualiziranje tema nije uspjelo. Pokušaj ponovo za nekoliko minuta."
 
 #: bulk-tagger/BulkTagger.js
 msgid "Subjects successfully updated."
-msgstr "Teme su uspješno ažurirane."
+msgstr "Teme su uspješno aktualizirane."
 
 #: bulk-tagger/index.js
 msgid "Filter subjects e.g. Epic"
@@ -15483,7 +15470,7 @@ msgstr "Bilješka izbrisana."
 
 #: modals/index.js
 msgid "Update successful!"
-msgstr "Ažuriranje uspješno!"
+msgstr "Aktualiziranje uspjelo!"
 
 #: modals/index.js
 msgid "No observations for this work."
@@ -15718,7 +15705,7 @@ msgstr "Bengalski"
 
 #: star-ratings/index.js
 msgid "Ratings update failed"
-msgstr "Ažuriranje ocjena nije uspjelo"
+msgstr "Aktualiziranje ocjena nije uspjelo"
 
 #: stats/index.js
 msgid "<span class=\"login-counts\">0</span> patrons have logged in at least once over the past 30 days."
@@ -15730,7 +15717,7 @@ msgstr "Kvalificiranje za pristup za osobe s oštećenjem vida"
 
 #: openlibrary/contribute/feed.py
 msgid "Edited this book"
-msgstr "Uredio/la ovu knjigu"
+msgstr "Uredio/la je ovu knjigu"
 
 #: openlibrary/contribute/feed.py
 msgid "Added this book"
@@ -15750,15 +15737,15 @@ msgstr "Spojio/la duplicirana djela"
 
 #: openlibrary/contribute/feed.py
 msgid "Updated this record"
-msgstr "Ažurirao/la ovaj zapis"
+msgstr "Aktualizirao/la je ovaj zapis"
 
 #: openlibrary/contribute/feed.py
 msgid "Edited this author"
-msgstr "Uredio/la ovog autora"
+msgstr "Uredio/la je ovog autora"
 
 #: openlibrary/contribute/feed.py
 msgid "Reverted an edit"
-msgstr "Vratio/la izmjenu"
+msgstr "Vratio/la je jedno uređivanje"
 
 #: openlibrary/contribute/feed.py
 msgid "a visitor"
@@ -15885,7 +15872,7 @@ msgstr "%(link_start)sSken%(link_end)s prikazuje stražnju koricu i eventualne k
 
 #: openlibrary/contribute/field_guides.py
 msgid "If you have the book, the back cover and any jacket flaps usually say what kind of book it is."
-msgstr "Ako imate knjigu, stražnja korica i eventualni preklopi obično navode o kojoj je vrsti knjige riječ."
+msgstr "Ako imaš knjigu, stražnja korica i eventualni preklopi obično navode o kojoj se vrsti knjige radi."
 
 #: openlibrary/contribute/field_guides.py
 msgid "Nonfiction can read like a story. A memoir that bends the truth is still nonfiction: it is presented as fact."
@@ -15897,7 +15884,7 @@ msgstr "Antologije i zbirke poprimaju oblik onoga što sadrže. Knjiga eseja o r
 
 #: openlibrary/contribute/field_guides.py
 msgid "Pick genres"
-msgstr "Odaberite žanrove"
+msgstr "Odaberi žanrove"
 
 #: openlibrary/contribute/field_guides.py
 msgid "Which genres fit this book?"
@@ -15909,9 +15896,9 @@ msgid ""
 "\n"
 "Otherwise look it up. Google Books lists Categories such as Fiction / Horror, WorldCat lists Genre/Form headings such as Fantasy fiction, and Goodreads shows what readers shelve it as."
 msgstr ""
-"Počnite od zapisa: teme, i opis ako postoji. Ako poznajete knjigu, odaberite prema onome što znate.\n"
+"Počni od zapisa: teme, i opis ako postoji. Ako poznaš knjigu, odaberi ono što znaš.\n"
 "\n"
-"Inače je potražite. Google Books navodi kategorije poput Fiction / Horror, WorldCat navodi natuknice žanra/oblika poput Fantasy fiction, a Goodreads prikazuje kako je čitatelji razvrstavaju."
+"Inače je potraži. Google Books navodi kategorije poput Fiction / Horror, WorldCat navodi natuknice žanra/oblika poput Fantasy fiction, a Goodreads prikazuje kako je čitatelji razvrstavaju."
 
 #: openlibrary/contribute/field_guides.py
 msgid "Goodreads"
@@ -15931,7 +15918,7 @@ msgstr "Odaberi svaki žanr koji odgovara. Nisi siguran za neki? Izostavi ga."
 
 #: openlibrary/contribute/field_guides.py
 msgid "Fill in publisher"
-msgstr "Popunite izdavača"
+msgstr "Popuni izdavača"
 
 #: openlibrary/contribute/field_guides.py
 msgid "Who published this edition?"
@@ -15948,7 +15935,7 @@ msgstr "%(link_start)sSken%(link_end)s prikazuje naslovnu stranicu. Prepišite i
 
 #: openlibrary/contribute/field_guides.py
 msgid "If you have the book, copy the imprint as it's printed on the title page or the spine."
-msgstr "Ako imate knjigu, prepišite impresum onako kako je otisnut na naslovnoj stranici ili na hrptu."
+msgstr "Ako imaš knjigu, prepiši impresum onako kako je otisnut na naslovnoj stranici ili na hrptu."
 
 #: openlibrary/contribute/field_guides.py
 msgid "Open Library records the imprint printed on the book, not the parent company. Anchor Books, not Penguin Random House."
@@ -15964,7 +15951,7 @@ msgstr "Datum izdavanja"
 
 #: openlibrary/contribute/field_guides.py
 msgid "Fill in publish date"
-msgstr "Popunite datum izdavanja"
+msgstr "Popuni datum izdavanja"
 
 #: openlibrary/contribute/field_guides.py
 msgid "When was this edition published?"
@@ -15981,11 +15968,11 @@ msgstr "%(link_start)sSken%(link_end)s prikazuje stranicu s autorskim pravima, k
 
 #: openlibrary/contribute/field_guides.py
 msgid "If you have the book, the copyright page gives the year this edition came out, often next to the publisher."
-msgstr "Ako imate knjigu, stranica s autorskim pravima navodi godinu izdavanja ovog izdanja, često uz naziv izdavača."
+msgstr "Ako imaš knjigu, stranica s autorskim pravima navodi godinu izdavanja ovog izdanja, često uz ime izdavača."
 
 #: openlibrary/contribute/field_guides.py
 msgid "Enter the year this edition came out, or the full date if a catalog gives one, such as March 2005. A later printing of the same edition keeps the edition's year."
-msgstr "Unesite godinu u kojoj je ovo izdanje izašlo, ili puni datum ako ga katalog navodi, primjerice ožujak 2005. Kasniji otisak istog izdanja zadržava godinu izdanja."
+msgstr "Unesi godinu u kojoj je ovo izdanje izašlo ili puni datum ako ga katalog navodi, npr. ožujak 2005. Kasniji otisak istog izdanja zadržava godinu izdanja."
 
 #: openlibrary/contribute/field_guides.py
 msgid "For example 2005 or March 2005"
@@ -15993,7 +15980,7 @@ msgstr "Na primjer 2005. ili ožujak 2005."
 
 #: openlibrary/contribute/field_guides.py
 msgid "Fill in ISBN"
-msgstr "Popunite ISBN"
+msgstr "Popuni ISBN"
 
 #: openlibrary/contribute/field_guides.py
 msgid "What is this edition's ISBN?"
@@ -16010,11 +15997,11 @@ msgstr "%(link_start)sSken%(link_end)s prikazuje stranicu s autorskim pravima i 
 
 #: openlibrary/contribute/field_guides.py
 msgid "If you have the book, the ISBN is printed on the copyright page and on the back cover, above the barcode."
-msgstr "Ako imate knjigu, ISBN je otisnut na stranici s autorskim pravima i na stražnjoj korici, iznad crtičnog koda."
+msgstr "Ako imaš knjigu, ISBN je otisnut na stranici s autorskim pravima i na stražnjoj korici, iznad crtičnog koda."
 
 #: openlibrary/contribute/field_guides.py
 msgid "An ISBN-10 and an ISBN-13 can name the same edition: 0140449264 and 9780140449266. Paste either, with or without hyphens. Books from before 1970 don't have one."
-msgstr "ISBN-10 i ISBN-13 mogu označavati isto izdanje: 0140449264 i 9780140449266. Zalijepite bilo koji od njih, s crticama ili bez njih. Knjige prije 1970. ga nemaju."
+msgstr "ISBN-10 i ISBN-13 mogu označavati isto izdanje: 0140449264 i 9780140449266. Zalijepi bilo koji od njih sa crticama ili bez njih. Knjige prije 1970. ga nemaju."
 
 #: openlibrary/contribute/field_guides.py
 msgid "The ISBN belongs to another format of the book: a hardcover, paperback, ebook and audiobook each have their own."
@@ -16051,7 +16038,7 @@ msgstr "%(link_start)sSken%(link_end)s prikazuje stranicu s autorskim pravima. K
 
 #: openlibrary/contribute/field_guides.py
 msgid "If you have the book, check the copyright page. Books from the 1970s on often print the LCCN there, in the cataloging data."
-msgstr "Ako imate knjigu, provjerite stranicu s autorskim pravima. Knjige od 1970-ih nadalje ondje često otiskuju LCCN, u katalogizacijskim podacima."
+msgstr "Ako imaš knjigu, provjeri stranicu s autorskim pravima. Knjige iz 1970-ih i nadalje ondje često otiskuju LCCN, u katalogizacijskim podacima."
 
 #: openlibrary/contribute/field_guides.py
 msgid "Hyphenated and padded forms are the same number: 75-425165 and 75425165. Paste either; Open Library stores the padded form."
@@ -16075,7 +16062,7 @@ msgstr "OCLC/WorldCat broj"
 
 #: openlibrary/contribute/field_guides.py
 msgid "Fill in OCLC number"
-msgstr "Popunite OCLC broj"
+msgstr "Popuni OCLC broj"
 
 #: openlibrary/contribute/field_guides.py
 msgid "What is this edition's WorldCat (OCLC) number?"
@@ -16111,7 +16098,7 @@ msgstr "Otvorio sam tiskani zapis i njegov izdavač i izdanje odgovaraju ovome."
 
 #: openlibrary/contribute/field_guides.py
 msgid "You'll need to borrow it first."
-msgstr "Prvo ćete je morati posuditi."
+msgstr "Najprije ju moraš posuditi."
 
 #: openlibrary/contribute/field_guides.py
 msgid "This edition has a Library of Congress record, which gives the language and the publisher as printed."
@@ -16131,15 +16118,15 @@ msgstr "ISFDB"
 
 #: openlibrary/contribute/initiatives.py
 msgid "Sort the Stacks"
-msgstr "Posloži Police"
+msgstr "Razvrstaj police"
 
 #: openlibrary/contribute/initiatives.py
 msgid "Mark the books people shelve most as fiction or nonfiction, and pick their genres."
-msgstr "Označite knjige koje ljudi najčešće stavljaju na police kao fikciju ili publicistiku, i odaberite njihove žanrove."
+msgstr "Označi knjige koje ljudi najčešće stavljaju na police kao fikciju ili publicistiku i odaberi njihove žanrove."
 
 #: openlibrary/contribute/initiatives.py
 msgid "Fill the Gaps"
-msgstr "Popuni Praznine"
+msgstr "Popuni praznine"
 
 #: openlibrary/contribute/initiatives.py
 msgid "Add missing covers, page counts, publishers and languages to the books people shelve most."
@@ -16654,7 +16641,7 @@ msgstr "Ima imena suradnika"
 
 #: openlibrary/edition_scorecard.py
 msgid "Contributor names (editors, illustrators, translators) enable searching by contributor."
-msgstr "Imena suradnika (urednika, ilustratora, prevoditelja) omogućuju pretraživanje po suradniku."
+msgstr "Imena suradnika (urednici, ilustratori, prevoditelji) omogućuju pretraživanje po suradniku."
 
 #: openlibrary/edition_scorecard.py
 msgid "Has a description"
@@ -17110,7 +17097,7 @@ msgstr[2] "Blokirano je %(count)d računa."
 #: openlibrary/plugins/admin/code.py
 #, python-format
 msgid "Reverted %(edits)d edits and deleted %(deleted)d records."
-msgstr "Poništeno je %(edits)d izmjena i izbrisano %(deleted)d zapisa."
+msgstr "Vraćena %(edits)d uređivanja i izbrisano %(deleted)d zapisa."
 
 #: openlibrary/plugins/admin/new_accounts.py
 #, python-format
@@ -17171,7 +17158,7 @@ msgstr[2] "%(count)s zapisa je već izbrisano"
 
 #: openlibrary/plugins/admin/new_accounts.py
 msgid "Only edit: a link on their profile"
-msgstr "Jedina izmjena: poveznica na profilu"
+msgstr "Jedino uređivanje: poveznica na njihovomprofilu"
 
 #: openlibrary/plugins/admin/new_accounts.py
 #, python-format
@@ -17538,11 +17525,11 @@ msgstr "Pročitane knjige"
 
 #: openlibrary/plugins/openlibrary/home.py
 msgid "Catalog Edits"
-msgstr "Promjene kataloga"
+msgstr "Uređivanja kataloga"
 
 #: openlibrary/plugins/openlibrary/home.py
 msgid "Lists Updated"
-msgstr "Ažurirani popisi"
+msgstr "Aktualizirani popisi"
 
 #: openlibrary/plugins/openlibrary/home.py
 msgid "Lists Created"
@@ -18261,7 +18248,7 @@ msgstr "Osobe čija prva promjena izdanja ili djela ikada pada u ovo razdoblje, 
 
 #: openlibrary/views/loanstats.py
 msgid "The share of edits saved through Tasks, on a Tasks page or in the drawer on a book's page."
-msgstr "Udio izmjena spremljenih putem Zadataka, na stranici Zadataka ili u ladici na stranici knjige."
+msgstr "Udio uređivanja spremljenih putem zadataka, na stranici „Zadaci” ili u ladici na stranici knjige."
 
 #: openlibrary/views/loanstats.py
 msgid "Both"
@@ -18273,19 +18260,19 @@ msgstr "Spremanja Zadataka"
 
 #: openlibrary/views/loanstats.py
 msgid "Edits saved through Tasks: on a Tasks page, or in the drawer on a book's page."
-msgstr "Izmjene spremljene putem Zadataka: na stranici Zadataka, ili u ladici na stranici knjige."
+msgstr "Uređivanja spremljena putem zadataka: na stranici „Zadaci” ili u ladici na stranici knjige."
 
 #: openlibrary/views/loanstats.py
 msgid "Tasks editors"
-msgstr "Urednici Zadataka"
+msgstr "Urednici zadataka"
 
 #: openlibrary/views/loanstats.py
 msgid "People who saved an edit through Tasks. In week and month views, someone who saved on several days counts once."
-msgstr "Osobe koje su spremile izmjenu putem Zadataka. U tjednom i mjesečnom prikazu, osoba koja je spremala na više dana broji se jednom."
+msgstr "Osobe koje su spremile uređivanja putem zadataka. U tjednom i mjesečnom prikazu, osoba koja je spremala na više dana se broji jednom."
 
 #: openlibrary/views/loanstats.py
 msgid "Saves per Tasks editor"
-msgstr "Spremanja po uredniku Zadataka"
+msgstr "Spremanja po uredniku zadataka"
 
 #: openlibrary/views/loanstats.py
 msgid "Tasks saves for each person who saved one."
@@ -20573,4 +20560,19 @@ msgstr[2] "<b>%(count)s</b> osoba su pomogle"
 
 #~ msgid "Why this book: on about %(count)s readers' shelves."
 #~ msgstr "Zašto ova knjiga: na oko %(count)s polica čitatelja."
+
+#~ msgid "Activated on <span class=\"time\">%(date)s</span> from <a href=\"/admin/ip/%(ip)s\">%(ip)s</a>."
+#~ msgstr "Aktiviran <span class=\"time\">%(date)s</span> od <a href=\"/admin/ip/%(ip)s\">%(ip)s</a>."
+
+#~ msgid "Showing %(username)s's requests only."
+#~ msgstr "Prikazuju se samo zahtjevi od %(username)s."
+
+#~ msgid "Show all requests"
+#~ msgstr "Prikaži sve zahtjeve"
+
+#~ msgid "Showing all requests."
+#~ msgstr "Prikazuju se svi zahtjevi."
+
+#~ msgid "Show my requests"
+#~ msgstr "Prikaži moje zahtjeve"
 
