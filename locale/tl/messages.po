@@ -1793,7 +1793,7 @@ msgstr "Nakalimutan Mo ang Iyong Internet Archive Email?"
 
 #: account/email/forgot-ia.html.jinja
 msgid "Please enter your Open Library email and password, and we’ll retrieve your Archive.org email."
-msgstr "Pakisok ang iyong Open Library email at password, at kami ay kukuha ng iyong Archive.org email."
+msgstr "Ipasok ang iyong Open Library email at password, at kami ay kukuha ng iyong Archive.org email."
 
 #: account/email/forgot-ia.html.jinja
 msgid "Your email is:"
@@ -1959,7 +1959,7 @@ msgstr "Buod"
 
 #: admin/imports.html
 msgid "Pending Items:"
-msgstr "Mga Nakatakdang Item:"
+msgstr "Mga Nakatakdang Items:"
 
 #: admin/imports.html
 #, python-format
@@ -2000,7 +2000,7 @@ msgstr "Mga Kamakailang Inangkat"
 
 #: admin/imports.html admin/imports_by_date.html contribute/admin/project.html.jinja
 msgid "Identifier"
-msgstr "Identifier"
+msgstr "Tagatukoy"
 
 #: admin/imports.html admin/imports_by_date.html
 msgid "Imported Time"
@@ -2208,15 +2208,15 @@ msgstr "Graph ng Natatanging IP ng mga bisita bawat araw"
 
 #: admin/index.html
 msgid "Borrows"
-msgstr "Pumutang"
+msgstr "Mga Panghihiram"
 
 #: admin/index.html
 msgid "Borrows, last 3 months graph"
-msgstr "Pumutang, graph ng huling 3 buwan"
+msgstr "Mga Panghihiram, graph ng huling 3 buwan"
 
 #: admin/index.html
 msgid "Borrows, last 2 years graph"
-msgstr "Pumutang, graph ng huling 2 taon"
+msgstr "Mga Panghihiram, graph ng huling 2 taon"
 
 #: admin/index.html
 msgid "Unique Logins"
@@ -2251,7 +2251,7 @@ msgstr[1] "%d Kasalukuyang Pautang"
 
 #: admin/loans_table.html
 msgid "Loan Expires"
-msgstr "Nagtatapos ang Pautang"
+msgstr "Pagtatapos ng Pautang"
 
 #: RecentChanges.html admin/ip/view.html admin/loans_table.html admin/people/edits.html recentchanges/render.html recentchanges/render.html.jinja recentchanges/updated_records.html
 msgid "What"
@@ -2622,7 +2622,7 @@ msgstr "[Sentro ng Admin] Mga Spam na Salita"
 
 #: admin/spamwords.html
 msgid "Please enter the SPAM regular expressions in the textarea below, one per line."
-msgstr "Pakisok ang mga SPAM na regular expression sa textarea sa ibaba, isa bawat linya."
+msgstr "Ipasok ang mga SPAM na regular expression sa textarea sa ibaba, isa bawat linya."
 
 #: admin/spamwords.html
 msgid "Be sure to escape any meta characters that are meant to be character literals."
@@ -2642,7 +2642,7 @@ msgstr "Mga Spam na Domain"
 
 #: admin/spamwords.html
 msgid "Please enter domains to blacklist in the textarea below, one per line."
-msgstr "Pakisok ang mga domain na ilalagay sa blacklist sa textarea sa ibaba, isa bawat linya."
+msgstr "Ipasok ang mga domain na ilalagay sa blacklist sa textarea sa ibaba, isa bawat linya."
 
 #: admin/inspect/store.html
 msgid "Admin Center / Inspect"
@@ -2662,7 +2662,7 @@ msgstr "Susi"
 
 #: admin/inspect/store.html
 msgid "Query"
-msgstr "Query"
+msgstr "Tanong"
 
 #: admin/inspect/store.html search/lists.html.jinja stats/lists.html.jinja
 msgid "Type"
@@ -2856,7 +2856,7 @@ msgstr "# ng mga pag-edit"
 
 #: admin/people/view.html
 msgid "Member Since:"
-msgstr "K membro Simula:"
+msgstr "Meyembro Simula:"
 
 #: admin/people/view.html
 msgid "Last Login:"
@@ -2868,7 +2868,7 @@ msgstr "Mga Tag:"
 
 #: admin/people/view.html
 msgid "Anonymize Account:"
-msgstr "I-anjronimo ang Account:"
+msgstr "I-anonimo ang Account:"
 
 #: admin/people/view.html
 msgid "Dry Run"
@@ -3448,7 +3448,7 @@ msgstr "Alam na namin ang tungkol sa <b>%(year)s %(publisher)s edition</b> ng <b
 
 #: books/edit.html
 msgid "Editing..."
-msgstr "Nagre-edit..."
+msgstr "Nag-eedit..."
 
 #: books/edit.html type/author/edit.html type/tag/form.html.jinja type/template/edit.html
 msgid "Delete Record"
@@ -3480,7 +3480,7 @@ msgstr "Magdagdag ng Mga Sipit"
 
 #: books/edit.html type/about/edit.html type/author/edit.html
 msgid "Links"
-msgstr "Mga U Links"
+msgstr "Mga Links"
 
 #: books/edit.html
 msgid "Work Series"
@@ -18975,7 +18975,7 @@ msgstr[1] "<b>%(count)s</b> tao ang tumulong"
 #~ msgstr "Ipadala Ito"
 
 #~ msgid "Please enter a new password for your Open Library account."
-#~ msgstr "Pakisok ang bagong password para sa iyong Open Library account."
+#~ msgstr "Ipasok ang bagong password para sa iyong Open Library account."
 
 #~ msgid "Reset"
 #~ msgstr "I-reset"
