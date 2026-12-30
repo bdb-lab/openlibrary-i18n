@@ -2856,7 +2856,7 @@ msgstr "# ng mga pag-edit"
 
 #: admin/people/view.html
 msgid "Member Since:"
-msgstr "K membro Simula:"
+msgstr "Meyembro Simula:"
 
 #: admin/people/view.html
 msgid "Last Login:"
@@ -2868,7 +2868,7 @@ msgstr "Mga Tag:"
 
 #: admin/people/view.html
 msgid "Anonymize Account:"
-msgstr "I-anjronimo ang Account:"
+msgstr "I-anonimo ang Account:"
 
 #: admin/people/view.html
 msgid "Dry Run"
@@ -3448,7 +3448,7 @@ msgstr "Alam na namin ang tungkol sa <b>%(year)s %(publisher)s edition</b> ng <b
 
 #: books/edit.html
 msgid "Editing..."
-msgstr "Nagre-edit..."
+msgstr "Nag-eedit..."
 
 #: books/edit.html type/author/edit.html type/tag/form.html.jinja type/template/edit.html
 msgid "Delete Record"
@@ -3480,7 +3480,7 @@ msgstr "Magdagdag ng Mga Sipit"
 
 #: books/edit.html type/about/edit.html type/author/edit.html
 msgid "Links"
-msgstr "Mga U Links"
+msgstr "Mga Links"
 
 #: books/edit.html
 msgid "Work Series"
