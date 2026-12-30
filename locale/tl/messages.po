@@ -1793,7 +1793,7 @@ msgstr "Nakalimutan Mo ang Iyong Internet Archive Email?"
 
 #: account/email/forgot-ia.html.jinja
 msgid "Please enter your Open Library email and password, and we’ll retrieve your Archive.org email."
-msgstr "Pakisok ang iyong Open Library email at password, at kami ay kukuha ng iyong Archive.org email."
+msgstr "Ipasok ang iyong Open Library email at password, at kami ay kukuha ng iyong Archive.org email."
 
 #: account/email/forgot-ia.html.jinja
 msgid "Your email is:"
